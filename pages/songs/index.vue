@@ -13,43 +13,29 @@ export default {
   data: () => ({
     title: '',
     cards: [
-      /*
       {
-        title: 'Купальскія',
-        src: require('@/assets/img/category/kupalle.jpg'),
+        title: 'Паставыя',
+        src: require('@/assets/img/category/cmok.jpg'),
         flex: 6,
         lg: 3,
-        toLink: { path: '/search', query: { tags: ['песні купальскія', 'песні пятроўскія'], t: 'Купальскія і пятроўскія' } }
+        toLink: { path: '/search', query: { tags: ['песні паставыя', 'песні піліпаўскія'], t: 'Паставыя' } },
+        tags: ['песні паставыя']
       },
-      {
-        title: 'Касарскія',
-        src: require('@/assets/img/category/kasarskia.jpg'),
-        flex: 6,
-        lg: 3,
-        toLink: { path: '/search', query: { tags: ['песні сенакосныя / касарскія / пакосныя'], t: 'Касарскія' } }
-      },
-      {
-        title: 'Жніўныя',
-        src: require('@/assets/img/category/zhniuniya.jpg'),
-        flex: 6,
-        lg: 3,
-        toLink: { path: '/search', query: { tags: ['песні жніўныя', 'жніво'], t: 'Жніўныя' } }
-      },
-      {
-        title: 'Восеньскія',
-        src: require('@/assets/img/category/vosenskiya.jpg'),
-        flex: 6,
-        lg: 3,
-        toLink: { path: '/search', query: { tags: ['песні восеньскія'], t: 'Восеньскія' } }
-      },
-      */
       {
         title: 'Калядныя',
         src: require('@/assets/img/category/kalyadi.jpg'),
         flex: 6,
         lg: 3,
-        toLink: { path: '/search', query: { tags: ['песні калядныя', 'абрады і святы зімовыя', 'каляды', 'калядоўшчыкі'], t: 'Калядныя' } },
-        tags: ['песні калядныя', 'абрады і святы зімовыя', 'каляды', 'калядоўшчыкі']
+        toLink: { path: '/search', query: { tags: ['песні калядныя'], t: 'Калядныя' } },
+        tags: ['песні калядныя']
+      },
+      {
+        title: 'Жаніцьба Цярэшкі',
+        src: require('@/assets/img/category/ciareszka.jpg'),
+        flex: 6,
+        lg: 3,
+        toLink: { path: '/search', query: { tags: ['жаніцьба Цярэшкі', 'прыпеўкі да "Жаніцьбы Цярэшкі"'], t: 'Жаіцьба Цярэшкі' } },
+        tags: ['жаніцьба Цярэшкі', 'прыпеўкі да "Жаніцьбы Цярэшкі"']
       },
       {
         title: 'Масленічныя',
@@ -81,6 +67,34 @@ export default {
         flex: 6,
         lg: 3,
         toLink: { path: '/search', query: { tags: ['Юр\'я'], t: 'Юр\'я' } }
+      },
+      {
+        title: 'Купальскія',
+        src: require('@/assets/img/category/kupalle.jpg'),
+        flex: 6,
+        lg: 3,
+        toLink: { path: '/search', query: { tags: ['песні купальскія', 'песні пятроўскія'], t: 'Купальскія і пятроўскія' } }
+      },
+      {
+        title: 'Касарскія',
+        src: require('@/assets/img/category/kasarskia.jpg'),
+        flex: 6,
+        lg: 3,
+        toLink: { path: '/search', query: { tags: ['песні сенакосныя / касарскія / пакосныя'], t: 'Касарскія' } }
+      },
+      {
+        title: 'Жніўныя',
+        src: require('@/assets/img/category/zhniuniya.jpg'),
+        flex: 6,
+        lg: 3,
+        toLink: { path: '/search', query: { tags: ['песні жніўныя', 'жніво'], t: 'Жніўныя' } }
+      },
+      {
+        title: 'Восеньскія',
+        src: require('@/assets/img/category/vosenskiya.jpg'),
+        flex: 6,
+        lg: 3,
+        toLink: { path: '/search', query: { tags: ['песні восеньскія'], t: 'Восеньскія' } }
       },
       {
         title: 'Пазаабрадавыя',
