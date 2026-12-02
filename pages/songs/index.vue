@@ -11,8 +11,9 @@ export default {
   components: categoryGrid,
 
   data: () => ({
-    // title: 'Актуальныя жанры',
+    title: '',
     cards: [
+      /*
       {
         title: 'Купальскія',
         src: require('@/assets/img/category/kupalle.jpg'),
@@ -41,6 +42,7 @@ export default {
         lg: 3,
         toLink: { path: '/search', query: { tags: ['песні восеньскія'], t: 'Восеньскія' } }
       },
+      */
       {
         title: 'Калядныя',
         src: require('@/assets/img/category/kalyadi.jpg'),
@@ -49,7 +51,6 @@ export default {
         toLink: { path: '/search', query: { tags: ['песні калядныя', 'абрады і святы зімовыя', 'каляды', 'калядоўшчыкі'], t: 'Калядныя' } },
         tags: ['песні калядныя', 'абрады і святы зімовыя', 'каляды', 'калядоўшчыкі']
       },
-      /*
       {
         title: 'Масленічныя',
         src: require('@/assets/img/category/maslenka.jpg'),
@@ -81,7 +82,6 @@ export default {
         lg: 3,
         toLink: { path: '/search', query: { tags: ['Юр\'я'], t: 'Юр\'я' } }
       },
-      */
       {
         title: 'Пазаабрадавыя',
         src: require('@/assets/img/category/pazaabrad.jpg'),
